@@ -1,0 +1,12 @@
+# Optional: put this app behind Caddy for a real domain + automatic HTTPS.
+#
+# Replace `perf.example.com` with your domain (a free DuckDNS subdomain works,
+# e.g. myperf.duckdns.org). Caddy fetches and renews a Let's Encrypt cert for
+# you — no manual certificate steps.
+#
+# Install Caddy, then:  sudo caddy run --config /path/to/Caddyfile
+# or copy this to /etc/caddy/Caddyfile and:  sudo systemctl restart caddy
+
+perf.example.com {
+    reverse_proxy localhost:3000
+}

@@ -1,0 +1,24 @@
+{
+  "name": "browser-performance-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered browser performance analyzer: runs Lighthouse audits, tracks Core Web Vitals over time, and uses AI to generate a prioritized, plain-English diagnosis and fix suggestions.",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "npm --prefix client run dev",
+    "client:install": "npm --prefix client install",
+    "build": "npm --prefix client install && npm --prefix client run build"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "better-sqlite3": "^11.3.0",
+    "chart.js": "^4.4.4",
+    "chrome-launcher": "^1.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "lighthouse": "^11.7.1",
+    "puppeteer": "^22.15.0"
+  }
+}
